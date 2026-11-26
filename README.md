@@ -22,7 +22,7 @@
 - 🤖 I build **LLM and computer-vision systems** and the backends that serve them, and I care about evaluation as much as the model
 - 🧑‍🤝‍🧑 **Vice Chairperson, AI & Machine Learning Club** at DJSCE: organizing workshops and building the AI/ML community on campus
 - 🌱 Currently going deeper into **agent evaluation, retrieval quality and model deployment**
-- 💼 Open to **ML / software engineering internships and new-grad roles**
+- 💼 Open to **AI / ML / software engineering roles**
 
 ## 🚀 Featured projects
 
@@ -58,7 +58,7 @@ Fine-tuned an ImageNet-pretrained Swin Transformer to classify MRI scans into gl
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### ⚔️ [AlgoZenith](https://github.com/Rachit1903/Dev_hacks) · [Live demo](https://dev-hacks-ruddy.vercel.app)
 **Real-time 1v1 competitive programming platform** (team project)
@@ -68,16 +68,6 @@ Fine-tuned an ImageNet-pretrained Swin Transformer to classify MRI scans into gl
 - End-to-end type-safe backend with TypeScript and Prisma ORM, plus an admin dashboard
 
 `Next.js` `TypeScript` `Node.js` `Socket.IO` `Redis` `BullMQ` `PostgreSQL` `Prisma`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔭 More coming soon
-I'm currently extending NeuroScan with:
-
-- Deduplicated, patient-aware evaluation
-- ONNX export and an inference latency benchmark
-- A FastAPI service and Docker image
 
 </td>
 </tr>
