@@ -60,7 +60,7 @@ Fine-tuned an ImageNet-pretrained Swin Transformer to classify MRI scans into gl
 <tr>
 <td colspan="2" valign="top">
 
-### ⚔️ [AlgoZenith](https://github.com/Rachit1903/Dev_hacks) · [▶ Watch demo](./assets/algozenith-demo.mp4)
+### ⚔️ [AlgoZenith](https://github.com/Rachit1903/Dev_hacks) · [▶ Watch demo](https://drive.google.com/file/d/1GzQpE9nDynqu6rUCsG1kJnYRdLYshzpn/view?usp=drive_link)
 **Real-time 1v1 competitive programming platform** (team project)
 
 - WebSocket matchmaking engine with **sub-100 ms** synchronization across concurrent duel rooms
